@@ -11,8 +11,6 @@ frontend/dist/
 frontend/dist-ssr/
 backend/dist/
 
-# Uploads (optional)
-# Uncomment if you don't want uploaded files in Git
 # backend/uploads/
 
 # Logs
